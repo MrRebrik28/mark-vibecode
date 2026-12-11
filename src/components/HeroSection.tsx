@@ -154,7 +154,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onOpenPlanner }) => {
                     Открыть живое окно на сайте
                   </button>
                   <a
-                    href="./downloads/Planner.exe"
+                    href="https://github.com/MrRebrik28/mark-vibecode/raw/main/public/downloads/Planner.exe"
                     download="Planner.exe"
                     className="inline-flex items-center justify-center gap-1.5 px-3.5 py-2.5 rounded-xl bg-[#F5F5F7] hover:bg-black/[0.07] text-[#1D1D1F] text-xs font-medium transition-colors"
                   >

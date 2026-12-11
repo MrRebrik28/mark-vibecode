@@ -337,7 +337,7 @@ export const FloatingPlanner: React.FC<FloatingPlannerProps> = ({ isOpen, onClos
       <div className="px-3.5 py-2.5 bg-[#202024] border-t border-[#2e2e34] flex items-center justify-between gap-2">
         <span className="text-[11px] text-[#a1a1aa]">Собрано за 5 мин (Python)</span>
         <a
-          href="./downloads/Planner.exe"
+          href="https://github.com/MrRebrik28/mark-vibecode/raw/main/public/downloads/Planner.exe"
           download="Planner.exe"
           className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-[#f4f4f5] hover:bg-white text-[#18181b] text-[11px] font-semibold transition-colors"
         >

@@ -84,7 +84,7 @@ export const AppsShowcase: React.FC<AppsShowcaseProps> = ({
               Открыть живое плавающее окно
             </button>
             <a
-              href="./downloads/Planner.exe"
+              href="https://github.com/MrRebrik28/mark-vibecode/raw/main/public/downloads/Planner.exe"
               download="Planner.exe"
               className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-[#27272a] hover:bg-[#323238] text-[#f4f4f5] text-xs font-medium border border-[#3f3f46] transition-colors"
             >
