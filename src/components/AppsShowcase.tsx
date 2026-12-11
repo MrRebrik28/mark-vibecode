@@ -57,8 +57,9 @@ export const AppsShowcase: React.FC<AppsShowcaseProps> = ({
     const matchesTag = activeTag === 'all' || app.painTags.includes(activeTag);
     const q = query.trim().toLowerCase();
     if (!q) return matchesTag;
-    const hay = `${app.title} ${app.subtitle} ${app.categoryLabel} ${app.problemNote} ${app.resultNote}`.toLowerCase();
-    return matchesTag && hay.includes(q);
+    const stem = q.length >= 5 ? q.slice(0, -1) : q;
+    const hay = `${app.title} ${app.subtitle} ${app.categoryLabel} ${app.problemNote} ${app.resultNote} ${app.prompt}`.toLowerCase();
+    return matchesTag && (hay.includes(q) || hay.includes(stem));
   });
 
   const renderLiveOrPreview = (app: MiniAppProject) => {
